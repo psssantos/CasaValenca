@@ -1,0 +1,7 @@
+import SteelFrameCreator as sfc
+
+a=FreeCAD.ActiveDocument.addObject("Part::FeaturePython","Steel_Frame")
+sfc.Steel_Frame(a)
+a.ViewObject.Proxy    =    0
+a.Separation = 400
+App.ActiveDocument.recompute()
